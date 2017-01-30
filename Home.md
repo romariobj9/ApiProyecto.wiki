@@ -77,3 +77,46 @@ por ultimo deberas abrir el pgAdmin III y agregar tu server (local):
 La  Base de datos con la que se trabajo en el proyecto de Arquitectura de aplicaciones son datos extraídos por paginas gubernamentales sobre información general(nombre,ciudad,latitud y longitud) de empresas eléctricas , universidades, hospitales públicos , aeropuertos y terminales terrestres del ecuador 
 Para realizar la importación de la base de datos simplemente deben de seleccionar una base creada y darle click derecho en el que aparecerán varias opciones entre ellas **import**, al seleccionar import se abrirá una interfaz en la que tendrán que seleccionar el archivo con la extensión .csv , y la codificacion adecuada en nuestro caso UTF8 , y al darle click en finalizar se generara la importación de la base de datos.
 
+# **Django-Rest-Framework**
+Para la creacion del proyecto debemos ubicarnos en el home desde la terminal y crear un proyecto esto lo podemos hacer a traves de la sentencia mkdir:
+
+>
+* $mkdir Proyecto-ac
+* $cd Proyecto-ac
+* $django-admin startproject institucion
+* $cd institucion
+
+Con esta sentencia estamos creando el proyecto usando django y accediendo al mismo para poder ver los archivos que se han creado , si todo sale bien debemos encontrar dos archivos importantes denominados settings y urls , en los cuales debemos editar para que utilice , en el settings debemos ademas añadir la manera de conectarse a la base de datos postgres , ubicando el nombre de la base , el nombre del proyecto , el usuario , la contraseña y el host.Ademas xiste un error habitual de los navegadores el cual nosotros debemos evitar,es en el settings permiso para que puedan entrar con una lista blanca de urls.
+
+Una vez modificado los urls y settings de la manera correcta insertamos el siguiente comando:
+
+>
+* $python manage.py startapp escuela
+
+Con este comando creamos la aplicacion donde encontraremos diferentes archivos que deberemos ir modificando para que funciones de correctamente , al inicio se crearan vacios , en el  models va el modelado que queremos para la aplicacion , tambien tenemos las vistas y hay que agregar dos archivos serializers y urls de la aplicacion .
+
+En el siguiente enlace encontraremos una breve demostracion de como deberian quedar cada uno de los archivos http://bit.ly/2j0KpOX.
+
+A continuacion ejecutaremos un makemigrations de la aplicacion para que nos genere la base de datos y nos funcione sin problemas la aplicacion . Si todo sale bien el siguiente comando seria realizar un migrate para verificar la migracion de la aplicacion , si no se produce ningun error en ninguno de los comandos creamos un superusuario en el que te pedira unos datos como el nombre del usuario , la contraseña y el email.
+Los comandos quedarian de la siguiente manera:
+
+>
+* $python manage.py makemigrations escuela
+* $python manage.py migrate
+* $python manage.py createsuperuser
+
+Y listo tenemos nuestra Api realizada en django-rest-framework ahora solo  nos faltaria correr la aplicacion : 
+
+>
+* $python manage.py runserver
+
+Se abrira un enlace para ir a la direccion localhost:8000 , el cual nos avisa de que la aplicacion esta corriendo , en localhost:8000/admin podemos administrar los datos de nuestra base y si queremos que al momento de listar no nos salga "Materi Object" debemos ir al models y agregar 
+
+>
+def __str__(self):
+	return "%s" % (self.title)
+
+Debe estar bien identado debajo de la ultima Class , caso contrario nos saldra un error de identacion.
+
+
+
