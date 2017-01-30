@@ -136,7 +136,11 @@ Con esos comandos instalamos apache , observamos el estado que tiene y lo inicia
 
 Ahora trabajaremos dentro de la carpeta public_html , en la que debemos de tener dos carpetas , una es controllers y otra es service , ademas un archivo index.html en el que se ira modificando según convenga para la consumicion de la Api.
 
-En este [enlace](https://github.com/romariobj9/ApiProyecto/tree/master/instituciones) se encuentra las carpetas finales anidadas con un estilo bootstrap e implementadas en el index.html, el index1.html se tomo a consideración de pruebas sin plantillas sin presentación solo la estructura
+En este [enlace](https://github.com/romariobj9/ApiProyecto/tree/master/instituciones) se encuentra las carpetas finales anidadas con un estilo bootstrap e implementadas en el index.html, el index1.html se tomo a consideración de pruebas sin plantillas, sin presentación solo estructura.
+
+La primera carpeta denominada controller posee las funciones que podemos realizar en la aplicación web , la cual nos permite también extraer los datos que ingresa el cliente , así mismo los datos que envía el servicio rest,   y esta está unida a la carpeta de service la que nos permite extraer los valores a partir del Get , añadir datos con Post , modificarlos con Put y eliminarlos con Delete.(Ej:$http.delete(path+nom+id+"/");)
+
+
 
 
 
