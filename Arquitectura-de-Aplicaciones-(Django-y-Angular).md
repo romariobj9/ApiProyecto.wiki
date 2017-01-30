@@ -140,9 +140,3 @@ En este [enlace](https://github.com/romariobj9/ApiProyecto/tree/master/instituci
 
 La primera carpeta denominada controller posee las funciones que podemos realizar en la aplicación web , la cual nos permite también extraer los datos que ingresa el cliente , así mismo los datos que envía el servicio rest,   y esta está unida a la carpeta de service la que nos permite extraer los valores a partir del Get , añadir datos con Post , modificarlos con Put y eliminarlos con Delete.(Ej:$http.delete(path+nom+id+"/");)
 
-# **Aplicación**
-
-
-
-
-
