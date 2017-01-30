@@ -117,7 +117,7 @@ def __str__(self):
 	return "%s" % (self.title)
 
 Debe estar bien identado debajo de la ultima Class , caso contrario nos saldrá un error de identación.
-
+Tambien podemos acceder a los archivos JSON atraves de los Snippets pero en esta ocasion cada JSON esta ubicado con el nombre de la institucion correspondiente, debemos ir a http://localhost:8000/Terminal/ y podremos observar el JSON de los terminales terrestres del ecuador.
 
 # **Angular**
 
@@ -139,6 +139,8 @@ Ahora trabajaremos dentro de la carpeta public_html , en la que debemos de tener
 En este [enlace](https://github.com/romariobj9/ApiProyecto/tree/master/instituciones) se encuentra las carpetas finales anidadas con un estilo bootstrap e implementadas en el index.html, el index1.html se tomo a consideración de pruebas sin plantillas, sin presentación solo estructura.
 
 La primera carpeta denominada controller posee las funciones que podemos realizar en la aplicación web , la cual nos permite también extraer los datos que ingresa el cliente , así mismo los datos que envía el servicio rest,   y esta está unida a la carpeta de service la que nos permite extraer los valores a partir del Get , añadir datos con Post , modificarlos con Put y eliminarlos con Delete.(Ej:$http.delete(path+nom+id+"/");)
+
+# **Aplicación**
 
 
 
