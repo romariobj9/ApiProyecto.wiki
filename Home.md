@@ -110,13 +110,27 @@ Y listo tenemos nuestra Api realizada en django-rest-framework ahora solo  nos f
 >
 * $python manage.py runserver
 
-Se abrira un enlace para ir a la direccion localhost:8000 , el cual nos avisa de que la aplicacion esta corriendo , en localhost:8000/admin podemos administrar los datos de nuestra base y si queremos que al momento de listar no nos salga "Materi Object" debemos ir al models y agregar 
+Se abrirá un enlace para ir a la dirección localhost:8000 , el cual nos avisa de que la aplicación esta corriendo , en localhost:8000/admin podemos administrar los datos de nuestra base y si queremos que al momento de listar no nos salga "Materia Object" debemos ir al models y agregar 
 
 >
 def __str__(self):
 	return "%s" % (self.title)
 
-Debe estar bien identado debajo de la ultima Class , caso contrario nos saldra un error de identacion.
+Debe estar bien identado debajo de la ultima Class , caso contrario nos saldrá un error de identación.
 
 
+# **Angular**
+
+Para la implementación de angular como cliente del Api creado anteriormente lo principal es descargar apache en el caso que no tengamos:
+
+>
+* $sudo apt-get install apache2
+* $sudo service apache2 status
+* $sudo service apache2 start
+
+Con esos comandos instalamos apache , observamos el estado que tiene y lo inicializamos , ahora creamos una carpeta en el home llamada public_html en los que le daremos permiso a apache para que desde ahi presentemos nuestras aplicaciones web, solo es necesario ejecutar el siguiente comando en la terminal en la carpeta public_html creada anteriormente:
+
+>
+* $ sudo a2enmod userdir
+* $ service apache2 restart
 
